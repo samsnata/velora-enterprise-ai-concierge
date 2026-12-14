@@ -1,5 +1,8 @@
 # Velora | Enterprise AI Hotel Concierge
 
+![velora-enterprise-ai-concierge portfolio hero graphic](docs/hero.svg)
+
+
 **Tenant-aware guest-service intelligence with grounded property-policy answers, citations and staff approval for consequential requests.**
 
 ![Velora | Enterprise AI Hotel Concierge — architecture overview](docs/overview.svg)
