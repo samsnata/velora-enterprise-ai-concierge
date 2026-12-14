@@ -1,0 +1,1 @@
+Enterprise hotel concierge AI prototype with tenant-safe policy retrieval, grounded responses, human approvals, and tested Python + Node.js cores.
